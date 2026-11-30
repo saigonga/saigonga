@@ -43,7 +43,7 @@
 
 ## Next release
 
-Learning CI/CD pipelines and going deeper on PostgreSQL. Open to SDE roles: [LinkedIn](https://www.linkedin.com/in/sai-gonga-9623311b3/) · [Instagram](https://instagram.com/gongasai)
+Learning CI/CD pipelines and going deeper on PostgreSQL. Open to SDE roles: [LinkedIn](https://www.linkedin.com/in/saigonga/) · [Instagram](https://instagram.com/gongasai)
 
 <details><summary>Fun fact</summary><br>
 

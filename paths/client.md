@@ -8,7 +8,7 @@ Dashboards, scrapers, APIs and sites your team can edit
 - **Scrapers and data pipelines** like [Web Scrapper](https://web-scrapper-kohl.vercel.app)
 - **APIs and backends** like [finance-backend](https://github.com/saigonga/finance-backend)
 - **Sites your team can edit** like an agency case-study site with its own admin page (client work, private)
-- **Start with** a message on [LinkedIn](https://www.linkedin.com/in/sai-gonga-9623311b3/) or [Instagram](https://instagram.com/gongasai)
+- **Start with** a message on [LinkedIn](https://www.linkedin.com/in/saigonga/) or [Instagram](https://instagram.com/gongasai)
 
 ---
 
